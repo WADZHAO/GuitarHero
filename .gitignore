@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.dSYM
+*.ipa
+*.xcarchive
+
+# Xcode user-specific data (windows, breakpoints, scheme prefs)
+xcuserdata/
+*.xcuserstate
+
+# Swift Package Manager (built outputs only — Package.resolved is tracked
+# under .xcodeproj/project.xcworkspace/xcshareddata/swiftpm/ for reproducibility)
+.build/
+.swiftpm/
+
+# Editors
+.vscode/
+.idea/
+
+# Claude Code session artifacts (CLAUDE.md itself is tracked deliberately)
+.claude/
+
+# Local recordings / DB are kept outside the repo, but ignore them just in case
+GuitarPractice/
+practice.sqlite
+*.m4a
